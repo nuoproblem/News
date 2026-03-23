@@ -1,0 +1,11 @@
+services:
+  backend:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./knowledge_base:/app/knowledge_base
+    env_file:
+      - .env
+    restart: unless-stopped

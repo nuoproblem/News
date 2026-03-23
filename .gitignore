@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Environment
+.env
+
+# Database
+data/
+*.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.obsidian/
+.codex/
+
+# OS
+.DS_Store
+Thumbs.db
+*.canvas
+
+# Runtime artifacts
+logs/
+review_outputs/
+frontend/node_modules/
+frontend/.next/
+
+# Knowledge base (auto-generated, optional to track)
+knowledge_base/daily/*
+!knowledge_base/daily/2026-03-23.md
+knowledge_base/review/*
+!knowledge_base/review/2026-03-23_20260323T140940Z/
+!knowledge_base/review/2026-03-23_20260323T140940Z/**
+# knowledge_base/weekly/
+# knowledge_base/deep_dives/
+knowledge_base/quality/
